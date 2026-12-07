@@ -20,13 +20,13 @@ See [docs/USAGE.md](docs/USAGE.md) for install, local usage, and Docker steps.
 ## Weekly Hacker News
 
 <!-- HACKER_NEWS_START -->
-Last updated: 2026-11-30 (UTC)
+Last updated: 2026-12-07 (UTC)
 
-- [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
-- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
-- [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum)
-- [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies)
-- [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
+- [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/)
+- [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html)
+- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
+- [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the)
+- [FreeCAD 26.3 released, moving to three releases a year](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3)
 <!-- HACKER_NEWS_END -->
 
 This section is updated weekly by the CI pipeline using the local scraper output.
